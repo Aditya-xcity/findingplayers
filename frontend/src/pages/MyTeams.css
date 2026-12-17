@@ -1,0 +1,44 @@
+/* My Teams page: only new classes (prefixed mt-); the look comes from App.css. */
+.mt-capitalize { text-transform: capitalize; }
+.mt-grow { flex: 1; min-width: 0; }
+.mt-description { font-size: 11px; color: #47566b; line-height: 1.5; margin: 0 0 8px; white-space: pre-wrap; }
+.mt-event { margin-bottom: 4px; }
+.mt-footnote { margin-top: 12px; }
+.mt-section-gap { margin-top: 20px; }
+.mt-note { font-style: italic; margin-top: 3px; }
+
+.mt-stat-line { display: flex; justify-content: space-between; font-size: 10px; padding: 7px 0; border-bottom: 1px solid #f0f2f5; color: #667487; }
+.mt-stat-line b { color: #35465d; font-weight: 650; }
+
+.mt-recruit-banner { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 12px; margin-bottom: 14px; border: 1px solid #e4e8ee; border-radius: 7px; background: #f8fafc; }
+.mt-recruit-banner b, .mt-recruit-banner small { display: block; }
+.mt-recruit-banner b { font-size: 11px; margin-bottom: 4px; }
+.mt-recruit-banner small { font-size: 9px; color: #8994a2; }
+.recruitment-content .person-row .tag-list { margin: 6px 0 0; }
+.mt-pill-closed { background: #f3f4f6; color: #98a1ad; }
+
+/* request rows: App.css only styles accepted / declined */
+.request-status.rejected, .request-status.revoked { background: #fbecec; color: #b55e5e; }
+.request-status.withdrawn { background: #f1f3f6; color: #8994a2; }
+.mt-requests { display: flex; flex-direction: column; gap: 14px; }
+.request-row .primary-button.mt-small { padding: 5px 11px; font-size: 9px; }
+.request-row { flex-wrap: wrap; }
+
+/* manage menu */
+.mt-menu-wrap { position: relative; flex: 0 0 auto; }
+.mt-menu-backdrop { position: fixed; inset: 0; z-index: 20; }
+.mt-menu { position: absolute; right: 0; top: calc(100% + 4px); z-index: 21; min-width: 170px; background: #fff; border: 1px solid #e1e6ed; border-radius: 8px; box-shadow: 0 8px 25px #26384b25; padding: 4px; }
+.mt-menu button { display: block; width: 100%; text-align: left; border: 0; background: transparent; padding: 9px 10px; border-radius: 5px; font-size: 10px; color: #34445a; }
+.mt-menu button:hover { background: #f3f6fa; }
+.mt-menu .mt-menu-danger { color: #b55e5e; }
+
+/* dialogs */
+.mt-confirm-text { font-size: 11px; color: #47566b; line-height: 1.5; margin: 0 0 16px; }
+.mt-modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.primary-button.mt-danger { background: #b55e5e; border-color: #b55e5e; }
+.primary-button.mt-danger:hover { background: #9c4b4b; }
+.small-outline.mt-danger-outline { color: #b55e5e; }
+.modal-form label.mt-check { flex-direction: row; align-items: center; gap: 8px; font-weight: 500; }
+.modal-form label.mt-check input { width: auto; }
+.modal-form .field-error { color: #b55e5e; font-weight: 400; }
+.person-row .small-outline { margin-left: 2px; }

@@ -1,4 +1,39 @@
-__pycache__/
-.venv/
-findingplayers.db
+﻿# Secrets - never commit. Only *.example files are tracked.
 .env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+
+# Legacy C++ build artifacts
+legacy/backend-cpp/build/
+legacy/backend-cpp/build-msvc/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+
+# Local dev database / logs / temp
+*.log
+*.tmp
+mysql-dev-data/
+
+# IDE / OS
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+
+# Vite cache
+.vite/

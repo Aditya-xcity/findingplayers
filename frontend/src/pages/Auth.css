@@ -1,0 +1,13 @@
+/* Login and Register pages. Reuses .panel, .modal-form, .primary-button, .field-error from the shared styles. */
+.auth-wrap { background: #f4f6f9; }
+.auth-card { width: 100%; max-width: 400px; padding: 28px 26px; box-shadow: 0 8px 28px rgba(32, 41, 54, 0.07); }
+.auth-brand { display: flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 18px; font-weight: 800; font-size: 16px; color: #202936; }
+.auth-card h1 { margin: 0 0 4px; font-size: 19px; color: #202936; text-align: center; }
+.auth-sub { margin: 0 0 20px; font-size: 11px; color: #738094; text-align: center; }
+.auth-card .primary-button { width: 100%; padding: 11px 15px; margin-top: 4px; }
+.auth-card .primary-button:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.auth-form-error { background: #fbeceb; border: 1px solid #e8c2c0; color: #b0413e; border-radius: 6px; padding: 9px 11px; font-size: 11px; }
+.auth-switch { margin: 18px 0 0; text-align: center; font-size: 11px; color: #738094; }
+.auth-switch a { color: #40536d; font-weight: 700; text-decoration: none; }
+.auth-switch a:hover { text-decoration: underline; }
+.modal-form input.input-invalid { border-color: #b0413e; }

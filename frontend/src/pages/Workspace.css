@@ -1,0 +1,59 @@
+/* Workspace tab styles. New classes are prefixed ws-; the rest reuses App.css. */
+.ws-panel { padding: 16px; }
+.ws-hint { margin: 12px 0 0; }
+.ws-empty { padding: 40px 25px; }
+.ws-empty p { margin: 8px 0 12px; }
+.ws-team-picker { min-width: 230px; border: 1px solid #dce2e9; border-radius: 6px; padding: 9px 10px; font-size: 11px; color: #34445a; background: #fff; }
+
+.ws-summary-grid, .ws-two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.ws-summary-grid .task-full-row { padding: 9px 4px; }
+
+.ws-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-bottom: 15px; }
+.ws-stats div { border: 1px solid #e4e8ee; border-radius: 7px; padding: 11px; text-align: center; }
+.ws-stats b { display: block; font-size: 18px; color: #35465d; }
+.ws-stats small { font-size: 9px; color: #8a95a3; }
+.ws-stats .ws-stat-alert b { color: #b55e5e; }
+.ws-link-btn { margin-top: 10px; }
+
+.ws-toolbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 13px; }
+.ws-check { display: inline-flex; align-items: center; gap: 6px; font-size: 10px; color: #47566b; }
+.ws-push { margin-left: auto; }
+.ws-new { margin-bottom: 14px; }
+.ws-form-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.ws-form-row label { min-width: 0; }
+.ws-form-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+.ws-task { cursor: default; flex-wrap: wrap; }
+.ws-task > span:nth-child(2) { min-width: 0; }
+.ws-task .task-done b { text-decoration: line-through; color: #8a95a3; }
+.ws-desc { white-space: pre-wrap; }
+.ws-overdue { color: #b55e5e; font-style: normal; font-weight: 700; }
+.ws-status { border: 1px solid #dce2e9; border-radius: 5px; padding: 5px 6px; font-size: 10px; background: #fff; color: #34445a; }
+.ws-icons { display: inline-flex; gap: 2px; }
+.ws-badge { font-size: 9px; font-weight: 700; padding: 3px 8px; border-radius: 10px; background: #edf0f4; color: #697688; }
+.ws-badge.ws-high { background: #f6e3e3; color: #a04848; }
+.ws-badge.ws-medium { background: #e8eef6; color: #40536d; }
+.ws-badge.ws-low { background: #edf0f4; color: #7c8796; }
+
+.ws-options { display: flex; flex-direction: column; gap: 7px; }
+.ws-option-row { display: flex; gap: 6px; align-items: center; }
+.ws-add { align-self: flex-start; }
+.ws-poll { margin-bottom: 13px; }
+.ws-poll-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.ws-poll-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+.ws-result { position: relative; overflow: hidden; align-items: center; text-align: left; }
+.ws-result:disabled { cursor: default; opacity: 1; }
+.ws-bar { position: absolute; inset: 0 auto 0 0; background: #e8eef6; transition: width .25s; }
+.ws-result-label, .ws-result-count { position: relative; }
+.ws-result.ws-mine { border-color: #40536d; }
+.ws-result.ws-mine .ws-bar { background: #d5dfec; }
+.ws-result.ws-mine .ws-result-label { font-weight: 700; color: #35465d; }
+
+.ws-announcement { margin-bottom: 11px; }
+.ws-body { font-size: 11px; color: #47566b; white-space: pre-wrap; margin: 0 0 8px; }
+
+@media (max-width: 800px) {
+  .ws-summary-grid, .ws-two-col, .ws-form-row { grid-template-columns: 1fr; }
+  .ws-stats { grid-template-columns: repeat(3, 1fr); }
+  .ws-team-picker { min-width: 0; width: 100%; }
+}

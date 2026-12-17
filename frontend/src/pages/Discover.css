@@ -1,0 +1,24 @@
+/* Discover page extras. App.css provides the base look; everything new is prefixed dc-. */
+.dc-match { margin-left: auto; font-size: 9px; font-weight: 700; color: #40536d; background: #e9edf2; border-radius: 10px; padding: 3px 8px; white-space: nowrap; }
+.member-foot .dc-match { margin-left: 0; }
+.dc-note { display: block; color: #8a95a3; font-size: 9px; margin-top: 6px; }
+.dc-desc { color: #6b7788; font-size: 11px; line-height: 1.5; margin: 0 0 8px; }
+.dc-gap { margin-top: 14px; }
+.dc-full { width: 100%; margin-top: 16px; }
+.dc-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
+.dc-input { width: 100%; box-sizing: border-box; border: 1px solid #dce2e9; border-radius: 6px; padding: 7px 8px; font-size: 10px; color: #34445a; background: #fff; outline: 0; margin-bottom: 4px; }
+.dc-input:focus { border-color: #8498b0; }
+.dc-sort { border: 1px solid #dce2e9; border-radius: 5px; padding: 4px 6px; font-size: 9px; color: #5d6c80; background: #fff; }
+.dc-head-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.dc-head-actions .segmented { margin-bottom: 0; }
+.dc-strip { margin-bottom: 18px; }
+.dc-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #edf0f4; font-size: 11px; }
+.dc-row small { color: #8a95a3; font-size: 9px; display: block; }
+.dc-mine { margin-bottom: 18px; }
+.dc-mine-row { padding: 10px 14px; margin-bottom: 8px; border-bottom: 0; }
+.dc-results-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.dc-results-grid > .empty-state { grid-column: 1 / -1; }
+@media (max-width: 800px) {
+  .dc-results-grid { grid-template-columns: 1fr; }
+  .dc-head-actions { flex-direction: column; align-items: flex-start; }
+}

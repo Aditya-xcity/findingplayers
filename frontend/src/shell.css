@@ -1,0 +1,15 @@
+/* Shell-level additions only. Page styles live in their own files (pages/*.css). */
+.toast-error { background: #b0413e; }
+.field-error { color: #b0413e; font-weight: 500; }
+.state-error { color: #b0413e; border-color: #e8c2c0; }
+.nav-item { text-decoration: none; display: inline-flex; align-items: center; }
+.global-search { display: flex; align-items: center; gap: 7px; background: #f3f5f8; border: 1px solid #e3e7ed; border-radius: 8px; padding: 0 10px; height: 34px; width: 220px; color: #7d8998; }
+.global-search input { border: 0; background: transparent; outline: 0; font-size: 11px; width: 100%; color: #34445a; }
+.logout-button { font-size: 11px; color: #566579; border: 1px solid #dce2e9; background: #fff; border-radius: 7px; height: 30px; padding: 0 10px; display: inline-flex; align-items: center; gap: 5px; }
+.logout-button:hover { background: #f0f3f7; }
+.auth-wrap { min-height: calc(100vh - 140px); display: grid; place-items: center; padding: 30px 16px; }
+.boot-screen { min-height: 100vh; display: grid; place-items: center; color: #738094; font-size: 12px; }
+@media (max-width: 1100px) { .global-search { width: 150px; } }
+@media (max-width: 850px) { .global-search { display: none; } }
+.brand-lockup, .user-chip { text-decoration: none; color: inherit; }
+.user-chip .avatar { color: #627184; }

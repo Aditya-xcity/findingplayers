@@ -1,0 +1,20 @@
+/* Profile page extras (base classes come from App.css). */
+.pf-level-tag { font-style: normal; opacity: .65; margin-left: 3px; }
+.pf-level { width: auto !important; flex: 0 0 auto; }
+.pf-row-actions { display: flex; gap: 2px; flex: 0 0 auto; }
+.pf-links { display: flex; flex-direction: column; gap: 8px; }
+.pf-link-row { display: flex; justify-content: space-between; gap: 10px; font-size: 10px; min-width: 0; }
+.pf-link-row span { color: #566579; font-weight: 650; }
+.pf-link-row a { color: #3e5878; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.pf-link-row em { color: #9aa4b1; font-style: normal; }
+.pf-pre { white-space: pre-wrap; }
+.pf-toggle-row { padding: 10px 0; border-top: 1px solid #edf0f4; }
+.pf-toggle-row small { max-width: 320px; }
+.pf-wide { width: 100%; }
+.pf-sub { font-size: 12px; margin: 0; }
+.pf-rule { border: 0; border-top: 1px solid #edf0f4; margin: 20px 0; }
+.pf-danger-text { color: #b55e5e; }
+.small-outline.pf-danger { color: #b55e5e; align-self: flex-start; }
+.primary-button.pf-danger-fill { background: #b55e5e; border-color: #b55e5e; }
+.primary-button.pf-danger-fill:hover { background: #9c4b4b; }
+.project-row .project-link { margin-top: 5px; color: #3e5878; }

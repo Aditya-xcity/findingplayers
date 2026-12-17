@@ -1,0 +1,11 @@
+/* Notification bell extras (base popover/row classes come from App.css). */
+.nb-badge { position: absolute; top: 2px; right: 1px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 8px; background: #d9534f; color: #fff; font-size: 9px; font-weight: 700; line-height: 16px; text-align: center; border: 1px solid #fff; }
+.nb-popover { max-width: calc(100vw - 24px); }
+.nb-list { max-height: 340px; overflow-y: auto; }
+.nb-row { width: 100%; text-align: left; border: 0; border-bottom: 1px solid #f0f2f5; background: transparent; cursor: pointer; }
+.nb-row:hover { background: #f6f8fb; }
+.nb-unread b { color: #1f2d40; }
+.nb-read b { color: #7d8795; font-weight: 500; }
+.nb-state { font-size: 11px; color: #8792a1; padding: 12px 2px; }
+.nb-error { color: #b3403b; }
+.nb-link { border: 0; background: transparent; color: #3e5878; font-weight: 700; font-size: 11px; cursor: pointer; }
